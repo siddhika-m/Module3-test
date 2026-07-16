@@ -1,0 +1,31 @@
+uuid: c37c9a59-da05-4252-be2f-fd36c4c5fa80
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_multi_image_banner
+    - node.type.products
+    - paragraphs.paragraphs_type.banner
+  module:
+    - entity_reference_revisions
+id: node.products.field_multi_image_banner
+field_name: field_multi_image_banner
+entity_type: node
+bundle: products
+label: 'Multi-image banner'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    target_bundles:
+      banner: banner
+    negate: 0
+    target_bundles_drag_drop:
+      banner:
+        weight: 2
+        enabled: true
+field_type: entity_reference_revisions

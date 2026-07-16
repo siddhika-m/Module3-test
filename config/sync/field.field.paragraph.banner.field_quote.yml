@@ -1,0 +1,19 @@
+uuid: 828b217a-1834-4adf-954c-14e6894055aa
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_quote
+    - paragraphs.paragraphs_type.banner
+id: paragraph.banner.field_quote
+field_name: field_quote
+entity_type: paragraph
+bundle: banner
+label: Quote
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string_long

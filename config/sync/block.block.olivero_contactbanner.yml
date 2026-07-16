@@ -1,0 +1,28 @@
+uuid: 5318a080-abfc-440c-a596-475835999534
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:banner_block:f91d1c00-9611-46a2-8195-5b53884c81fa'
+  module:
+    - block_content
+    - system
+  theme:
+    - olivero
+id: olivero_contactbanner
+theme: olivero
+region: breadcrumb
+weight: -8
+provider: null
+plugin: 'block_content:f91d1c00-9611-46a2-8195-5b53884c81fa'
+settings:
+  id: 'block_content:f91d1c00-9611-46a2-8195-5b53884c81fa'
+  label: 'Contact Banner'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility:
+  request_path:
+    id: request_path
+    negate: false
+    pages: /contact/get_in_touch

@@ -1,0 +1,19 @@
+uuid: a329196d-b1f0-4287-bb9f-fc505385529d
+langcode: en
+status: true
+dependencies:
+  config:
+    - contact.form.get_in_touch
+    - field.storage.contact_message.field_last_name
+id: contact_message.get_in_touch.field_last_name
+field_name: field_last_name
+entity_type: contact_message
+bundle: get_in_touch
+label: 'Last Name'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

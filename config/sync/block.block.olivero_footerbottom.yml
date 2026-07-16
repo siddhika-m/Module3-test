@@ -1,0 +1,23 @@
+uuid: dded8da9-698e-4eb2-894d-66b6b505615f
+langcode: en
+status: true
+dependencies:
+  content:
+    - 'block_content:basic:3c59f83d-5b14-4314-82e2-49c9e8c1900c'
+  module:
+    - block_content
+  theme:
+    - olivero
+id: olivero_footerbottom
+theme: olivero
+region: footer_bottom
+weight: 0
+provider: null
+plugin: 'block_content:3c59f83d-5b14-4314-82e2-49c9e8c1900c'
+settings:
+  id: 'block_content:3c59f83d-5b14-4314-82e2-49c9e8c1900c'
+  label: 'Footer Bottom'
+  label_display: '0'
+  provider: block_content
+  view_mode: full
+visibility: {  }

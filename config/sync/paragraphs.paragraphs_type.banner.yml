@@ -1,0 +1,10 @@
+uuid: 8bae02b3-b605-499c-97f2-1c816b20ed06
+langcode: en
+status: true
+dependencies: {  }
+id: banner
+label: Banner
+icon_uuid: null
+icon_default: null
+description: 'This for multi-image banner'
+behavior_plugins: {  }

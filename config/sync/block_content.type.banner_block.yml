@@ -1,0 +1,8 @@
+uuid: df9c64f0-a663-4805-bc01-b5a29672e546
+langcode: en
+status: true
+dependencies: {  }
+id: banner_block
+label: 'Banner block'
+revision: false
+description: 'This block is used for displaying a banner'

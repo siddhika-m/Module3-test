@@ -1,0 +1,23 @@
+uuid: 16df806b-7024-4320-a7b0-d87eaf37eae9
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.news
+  module:
+    - node
+id: news_path
+label: 'News path'
+type: 'canonical_entities:node'
+pattern: '/newsroom/[node:title]'
+selection_criteria:
+  229cb43c-490f-4bbd-bddf-0cef86d9a5db:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      news: news
+selection_logic: and
+weight: -5
+relationships: {  }

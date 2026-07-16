@@ -1,0 +1,11 @@
+uuid: d8d5f38c-a49a-443d-a5df-a0aa3471d337
+langcode: en
+status: true
+dependencies:
+  enforced:
+    module:
+      - webform
+name: 'Webform (Default) - DO NOT EDIT'
+format: webform_default
+weight: 100
+filters: {  }
