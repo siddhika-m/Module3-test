@@ -1,0 +1,14 @@
+uuid: afdd60f1-8699-48ec-a47f-af881d14e4f3
+langcode: en
+status: true
+dependencies: {  }
+name: small_50_x_50
+label: 'Small (50 x 50)'
+effects:
+  d5e6ddee-aab2-4a9e-8eb2-d1c3041dbaec:
+    uuid: d5e6ddee-aab2-4a9e-8eb2-d1c3041dbaec
+    id: image_resize
+    weight: 1
+    data:
+      width: 50
+      height: 50

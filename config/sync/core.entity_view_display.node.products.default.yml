@@ -1,0 +1,46 @@
+uuid: 26bad8e7-600e-4e68-a7ac-fea55942920a
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.products.field_multi_image_banner
+    - field.field.node.products.field_product_features
+    - field.field.node.products.field_product_gallery
+    - node.type.products
+  module:
+    - entity_reference_revisions
+    - text
+    - user
+id: node.products.default
+targetEntityType: node
+bundle: products
+mode: default
+content:
+  field_multi_image_banner:
+    type: entity_reference_revisions_entity_view
+    label: hidden
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_product_features:
+    type: text_default
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_product_gallery:
+    type: entity_reference_entity_view
+    label: above
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 3
+    region: content
+hidden:
+  links: true
+  search_api_excerpt: true

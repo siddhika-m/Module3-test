@@ -1,0 +1,9 @@
+uuid: 582aa3d3-16e4-40ed-b49b-155454ae1fe2
+langcode: en
+status: true
+dependencies: {  }
+name: Products
+vid: products
+description: null
+weight: 0
+new_revision: false

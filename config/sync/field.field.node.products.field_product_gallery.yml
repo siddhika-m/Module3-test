@@ -1,0 +1,29 @@
+uuid: 585ef4a4-6fa2-4eaa-bd23-4da7755cdeb7
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_product_gallery
+    - media.type.image
+    - node.type.products
+id: node.products.field_product_gallery
+field_name: field_product_gallery
+entity_type: node
+bundle: products
+label: 'Product gallery'
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+      direction: ASC
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference

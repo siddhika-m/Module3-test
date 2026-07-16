@@ -1,0 +1,12 @@
+uuid: a74650fb-4467-492b-bb0c-b7eb1e51080d
+langcode: en
+status: true
+dependencies: {  }
+id: get_in_touch
+label: 'Get In Touch'
+recipients:
+  - admin@gmail.com
+reply: ''
+weight: 0
+message: 'Our team will get in touch with you soon! '
+redirect: /home

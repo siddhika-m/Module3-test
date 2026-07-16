@@ -1,0 +1,23 @@
+uuid: c94d376a-2db7-4aa9-bb15-a6bea3a64379
+langcode: en
+status: true
+dependencies:
+  config:
+    - node.type.products
+  module:
+    - node
+id: product_path
+label: 'Product path'
+type: 'canonical_entities:node'
+pattern: '/products/[node:title]'
+selection_criteria:
+  9a79942b-7c26-4357-9842-36312d27fed3:
+    id: 'entity_bundle:node'
+    negate: false
+    context_mapping:
+      node: node
+    bundles:
+      products: products
+selection_logic: and
+weight: -5
+relationships: {  }

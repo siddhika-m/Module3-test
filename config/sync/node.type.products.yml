@@ -1,0 +1,18 @@
+uuid: ca851b36-8af6-4b88-93ee-17d87b4237a2
+langcode: en
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:menu_link_content:707edbef-a6c0-4c07-b4b9-6fbf919d1954'
+name: Products
+type: products
+description: 'This is a product page'
+help: null
+new_revision: true
+preview_mode: 1
+display_submitted: true

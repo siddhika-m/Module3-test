@@ -1,0 +1,60 @@
+uuid: bf71ee3e-62d6-4164-ba8c-3f46564797f3
+langcode: en
+status: true
+dependencies:
+  config:
+    - field.field.node.basic_page.field_image
+    - field.field.node.basic_page.field_long_body
+    - field.field.node.basic_page.field_name_our_partners
+    - field.field.node.basic_page.field_page_body
+    - node.type.basic_page
+  module:
+    - image
+    - text
+    - user
+id: node.basic_page.default
+targetEntityType: node
+bundle: basic_page
+mode: default
+content:
+  field_image:
+    type: image
+    label: hidden
+    settings:
+      image_link: ''
+      image_style: ''
+      image_loading:
+        attribute: lazy
+    third_party_settings: {  }
+    weight: 1
+    region: content
+  field_long_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 2
+    region: content
+  field_name_our_partners:
+    type: entity_reference_entity_view
+    label: inline
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    weight: 4
+    region: content
+  field_page_body:
+    type: text_default
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    weight: 3
+    region: content
+  links:
+    settings: {  }
+    third_party_settings: {  }
+    weight: 0
+    region: content
+hidden:
+  search_api_excerpt: true
